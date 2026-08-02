@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jarmstrong158/cambium-remote",
   "title": "cambium (remote)",
-  "description": "Self-hosted Cloudflare Worker for read-only recall of cambium team/org knowledge.",
+  "description": "Cloudflare Worker for read-only recall of cambium knowledge. MCP 2026-07-28, dual-era.",
   "repository": {
     "url": "https://github.com/jarmstrong158/cambium-remote",
     "source": "github"
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "remotes": [
     {
       "type": "streamable-http",
