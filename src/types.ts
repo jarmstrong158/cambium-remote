@@ -55,6 +55,10 @@ export type TeamScopeMode = "discover" | "allowlist";
 export interface Env {
   // Secrets (set in the Cloudflare dashboard, never in code/repo).
   AUTH_TOKEN?: string;
+  // Status-only credential for GET /status/<token>. Grants the counts and
+  // nothing else -- it cannot call recall, so wiring another service to it does
+  // not put a full-access token in a second place. Unset means the route 404s.
+  STATUS_TOKEN?: string;
   GH_PAT?: string;
   // Vars (wrangler.toml).
   ORG_REPO?: string; // "owner/name" of the dedicated org knowledge repo
